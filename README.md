@@ -159,7 +159,7 @@ Je relis le résumé, je laisse la mise sous tension automatique cochée, puis j
 
 ## La suite
 
-Installation de Debian 13 dans cette VM : à venir.
+L’installation et la configuration de Debian 13 dans cette VM sont expliquées dans le projet [Installation-Debian13](https://github.com/Lugane14/Installation-Debian13).
 
 ---
 
