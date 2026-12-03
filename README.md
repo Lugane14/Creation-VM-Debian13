@@ -1,6 +1,6 @@
 # Créer une machine virtuelle Debian 13 avec VMware Workstation
 
-**Réalisation R2 · BTS SIO option SISR · H3 Hitema**
+**Réalisation R1 · BTS SIO option SISR · H3 Hitema**
 
 Dans ce projet, je montre pas à pas comment j’ai créé une machine virtuelle (VM) prête à recevoir **Debian 13**, avec l’assistant de **VMware Workstation Pro** en mode personnalisé. Pour chaque étape, il y a la capture d’écran, le réglage choisi et la raison de ce choix.
 
